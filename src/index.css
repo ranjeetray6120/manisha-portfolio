@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+*::before,
+*::after,
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #f97316 0, #020617 45%, #020617 100%);
+  color: #f9fafb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* 3D-style heading text for hero */
+.hero-3d {
+  text-shadow:
+    0 4px 0 rgba(0, 0, 0, 0.5),
+    0 10px 20px rgba(0, 0, 0, 0.8);
+}
+
+/* Simple 3D tilt hover effect used on cards and buttons */
+.tilt-3d {
+  transform: translateZ(0);
+  transition: transform 300ms ease, box-shadow 300ms ease, filter 300ms ease;
+  transform-style: preserve-3d;
+}
+
+.tilt-3d:hover {
+  transform: translateY(-6px) rotateX(6deg) rotateY(-6deg) scale(1.02);
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.85);
+  filter: brightness(1.05);
+}
